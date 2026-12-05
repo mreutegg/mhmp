@@ -26,7 +26,7 @@ class LAZ {
     static void unzip(File laz, File xyzc) throws IOException {
         String[] args = new String[] {
                 "-oparse", "xyzc",
-                "-keep_class", "3", "4", "5", "6",
+                "-keep_class", "2", "3", "4", "5", "6", "9", "10", "11",
                 "-keep_return", "1",
                 "-i", laz.getAbsolutePath(),
                 "-o", xyzc.getAbsolutePath()};

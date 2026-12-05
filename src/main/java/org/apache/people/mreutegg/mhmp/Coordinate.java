@@ -61,21 +61,19 @@ public class Coordinate {
     public Material getMaterial() {
         Material m;
         if (k == LidarClassification.LOW_VEGETATION) {
-            m = Material.GRASS;
+            m = Material.SHORT_GRASS;
         } else if (k == LidarClassification.MEDIUM_VEGETATION) {
             m = Material.TALL_GRASS;
         } else if (k == LidarClassification.HIGH_VEGETATION) {
             m = Material.OAK_LEAVES;
         } else if (k == LidarClassification.BUILDING) {
             m = Material.STONE;
-        } else if (k == LidarClassification.LOW_POINT) {
-            m = getGroundMaterial();
         } else if (k == LidarClassification.WATER) {
             m = Material.WATER;
         } else if (k == LidarClassification.RAIL) {
-            m = Material.RAIL;
+            m = Material.GRAY_CONCRETE;
         } else if (k == LidarClassification.ROAD_SURFACE) {
-            m = Material.GRAVEL;
+            m = Material.GRAY_CONCRETE;
         } else {
             m = getGroundMaterial();
         }

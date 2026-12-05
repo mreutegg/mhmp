@@ -155,7 +155,7 @@ public class ZHGenerator extends ChunkGenerator implements Closeable {
                 if (c.getMaterial() == Material.STONE) {
                     stoneUntilDirt(data, x, y, z);
                 } else if (c.getMaterial() == Material.TALL_GRASS
-                        || c.getMaterial() == Material.GRASS) {
+                        || c.getMaterial() == Material.SHORT_GRASS) {
                     if (b.getMaterial() != Material.AIR) {
                         // put grass one block higher
                         data.setBlock(x, y + 1, z, c.getMaterial());

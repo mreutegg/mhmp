@@ -28,7 +28,7 @@ import java.util.logging.Logger;
 
 class LidarRepository extends TileRepository {
 
-    private static final String BASE_URL = "http://maps.zh.ch/download/hoehen/2014/lidar/";
+    private static final String BASE_URL = "https://maps.zh.ch/download/hoehen/2014/lidar/";
 
     private final ExecutorService executor;
 

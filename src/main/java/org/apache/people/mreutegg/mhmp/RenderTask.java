@@ -125,7 +125,7 @@ public class RenderTask extends BukkitRunnable {
                         block = loc.add(0, 1, 0).getBlock();
                     }
                     block.setType(m);
-                } else if (m == Material.GRASS) {
+                } else if (m == Material.SHORT_GRASS) {
                     loc.getBlock().setType(m);
                 } else {
                     for (int i = 0; i < 3; i++) {
@@ -143,7 +143,7 @@ public class RenderTask extends BukkitRunnable {
         Location l = loc.clone();
         for (int i = 0; i < 20; i++) {
             Material m = l.subtract(0, 1, 0).getBlock().getType();
-            if (m == Material.DIRT || m == Material.GRASS) {
+            if (m == Material.DIRT || m == Material.SHORT_GRASS) {
                 return l.add(0, 1, 0);
             }
         }

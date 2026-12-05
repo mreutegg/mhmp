@@ -28,8 +28,6 @@ public interface LidarClassification {
 
     int BUILDING = 6;
 
-    int LOW_POINT = 7;
-
     int WATER = 9;
 
     int RAIL = 10;

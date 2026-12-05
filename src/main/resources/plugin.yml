@@ -16,6 +16,9 @@ main: org.apache.people.mreutegg.mhmp.MHMPlugin
 version: 0.1
 api-version: 1.13
 load: STARTUP
+libraries:
+  - com.google.guava:guava:33.8.0-jre
+  - com.github.mreutegg:laszip4j:0.21
 commands:
   render:
     description: Render a height model in Minecraft

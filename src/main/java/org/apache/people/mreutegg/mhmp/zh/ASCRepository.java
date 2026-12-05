@@ -25,7 +25,7 @@ import java.util.logging.Logger;
 
 class ASCRepository extends TileRepository {
 
-    private static final String BASE_URL = "http://maps.zh.ch/download/hoehen/2014/dtm/asc/";
+    private static final String BASE_URL = "https://maps.zh.ch/download/hoehen/2014/dtm/asc/";
 
     ASCRepository(File dir, Logger log) throws IOException {
         super(new File(dir, "asc"), BASE_URL, log);
